@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -aoiE \"\\(PortNumber|IPAddress|TCP|telnet\\)[^|]{0,30}\" OIP-D50C_DEMO_CP3.sm2)",
+      "Bash(grep -aoE \"Port[^A-Za-z0-9].{0,40}\" OIP-D50C_DEMO_CP3.sm2)",
+      "Bash(grep -aoE \".{0,40}TCP/IP Client.{0,80}\" OIP-D50C_DEMO_CP3.sm2)"
+    ]
+  }
+}

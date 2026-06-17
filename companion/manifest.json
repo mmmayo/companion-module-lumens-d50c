@@ -1,0 +1,26 @@
+{
+	"id": "lumens-oip-d50c",
+	"name": "lumens-oip-d50c",
+	"shortname": "OIP-D50C",
+	"description": "Control the Lumens OIP-D50C AV-over-IP controller over TCP (runs configured macros / scenes)",
+	"version": "1.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-lumens-oip-d50c.git",
+	"bugs": "https://github.com/bitfocus/companion-module-lumens-oip-d50c/issues",
+	"maintainers": [
+		{
+			"name": "Scott Schuster",
+			"email": "scott.schusterr@gmail.com"
+		}
+	],
+	"legacyIds": [],
+	"runtime": {
+		"type": "node18",
+		"api": "nodejs-ipc",
+		"apiVersion": "1.14.1",
+		"entrypoint": "../main.js"
+	},
+	"manufacturer": "Lumens",
+	"products": ["OIP-D50C"],
+	"keywords": ["AVoIP", "matrix", "video wall", "macro", "Lumens", "OIP"]
+}
